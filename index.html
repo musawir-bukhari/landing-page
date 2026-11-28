@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEXORA — Digital Innovation Studio</title>
+<meta name="description" content="NEXORA is a digital innovation studio crafting cinematic web experiences, UI/UX, digital strategy and creative technology.">
+<meta property="og:title" content="NEXORA — Digital Innovation Studio">
+<meta property="og:description" content="We build the future of digital experiences.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#08090D">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><span class="loader-logo">NEXORA</span><i class="loader-bar"></i></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="cursor-dot" id="cDot" aria-hidden="true"></div><div class="cursor-glow" id="cGlow" aria-hidden="true"></div>
+<canvas id="particles" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#home" aria-label="NEXORA home">NEX<b>ORA</b></a>
+  <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  <nav class="menu" id="menu" aria-label="Primary">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    <a class="btn btn-sm" href="#contact" data-magnetic>Get Started</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+  <div class="grid-bg"></div><div class="mesh"></div>
+  <span class="shape s1"></span><span class="shape s2"></span><span class="shape s3"></span>
+  <div class="hero-inner">
+    <p class="eyebrow reveal">Digital Innovation Studio</p>
+    <h1 class="stagger"><span class="w" style="--i:0">WE</span> <span class="w" style="--i:1">BUILD</span> <span class="w" style="--i:2">THE</span> <span class="w grad" style="--i:3">FUTURE</span> <span class="w" style="--i:4">OF</span> <span class="w" style="--i:5">DIGITAL</span> <span class="w grad" style="--i:6">EXPERIENCES.</span></h1>
+    <p class="lead reveal" style="--d:.5s">Transforming bold ideas into extraordinary digital experiences through creativity, technology, and innovation.</p>
+    <div class="cta-row reveal" style="--d:.7s"><a class="btn" href="#contact" data-magnetic>Start a Project</a><a class="btn ghost" href="#projects" data-magnetic>View Our Work</a></div>
+  </div>
+  <div class="orb-wrap" aria-hidden="true"><div class="orb" id="orb"><i></i><i></i><i></i></div></div>
+  <a class="scroll-ind" href="#about" aria-label="Scroll to About"><span></span></a>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap two">
+    <div class="reveal">
+      <p class="eyebrow">About NEXORA</p>
+      <h2>WE DON’T FOLLOW THE FUTURE. <span class="grad">WE CREATE IT.</span></h2>
+      <p class="muted">NEXORA is a digital innovation studio where designers, engineers and strategists work as one. We craft immersive products, brands and platforms that feel ahead of their time — and perform like it too.</p>
+      <div class="stats">
+        <div><b data-count="50" data-suffix="+">0</b><span>Projects</span></div>
+        <div><b data-count="30" data-suffix="+">0</b><span>Clients</span></div>
+        <div><b data-count="5" data-suffix="+">0</b><span>Years</span></div>
+        <div><b data-count="100" data-suffix="%">0</b><span>Creative Focus</span></div>
+      </div>
+    </div>
+    <div class="about-vis reveal" aria-hidden="true"><div class="ring r1" data-speed=".06"></div><div class="ring r2" data-speed="-.05"></div><div class="core" data-speed=".1"></div><div class="chip c1" data-speed="-.08">UI/UX</div><div class="chip c2" data-speed=".08">Code</div></div>
+  </div>
+</section>
+
+<section class="sec alt" id="services">
+  <div class="wrap">
+    <p class="eyebrow reveal">What We Do</p><h2 class="reveal">Services built for <span class="grad">impact</span></h2>
+    <div class="cards">
+      <article class="card glass reveal" data-tilt><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><h3>Web Development</h3><p>Fast, accessible, scalable websites and web apps engineered with clean, modern code.</p></article>
+      <article class="card glass reveal" data-tilt style="--d:.1s"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5M3 17l9 5 9-5"/></svg><h3>UI/UX Design</h3><p>Human-centered interfaces with striking visuals and effortless, intuitive flows.</p></article>
+      <article class="card glass reveal" data-tilt style="--d:.2s"><svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V4M16 19v-7M22 19H2"/></svg><h3>Digital Strategy</h3><p>Research-led roadmaps that align your brand, audience and growth goals.</p></article>
+      <article class="card glass reveal" data-tilt style="--d:.3s"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/></svg><h3>Creative Technology</h3><p>Interactive, generative and immersive experiences that push the browser further.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="projects">
+  <div class="wrap">
+    <p class="eyebrow reveal">Featured Projects</p><h2 class="reveal">Work that <span class="grad">moves</span> people</h2>
+    <div class="projects">
+      <article class="proj reveal"><div class="pv p1"><div class="pv-in"></div></div><div class="ov"><span>View case study</span></div><div class="pt"><small>AI Platform</small><h3>AURA</h3><p>An intelligent assistant platform with adaptive, conversational interfaces.</p></div></article>
+      <article class="proj reveal" style="--d:.1s"><div class="pv p2"><div class="pv-in"></div></div><div class="ov"><span>View case study</span></div><div class="pt"><small>Technology Dashboard</small><h3>NEXUS</h3><p>A real-time analytics dashboard that turns complex data into clear decisions.</p></div></article>
+      <article class="proj reveal" style="--d:.2s"><div class="pv p3"><div class="pv-in"></div></div><div class="ov"><span>View case study</span></div><div class="pt"><small>Digital Commerce</small><h3>ORBIT</h3><p>A premium commerce experience built for speed, delight and conversion.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="why">
+  <div class="wrap">
+    <p class="eyebrow reveal">Why Choose Us</p><h2 class="reveal">Different by <span class="grad">design</span></h2>
+    <div class="why">
+      <div class="why-i big reveal"><span>01</span><h3>Creative Thinking</h3><p>We challenge briefs, explore bold directions and avoid the template look.</p></div>
+      <div class="why-i reveal" style="--d:.1s"><span>02</span><h3>Advanced Technology</h3><p>Modern, lean stacks chosen for longevity.</p></div>
+      <div class="why-i reveal" style="--d:.2s"><span>03</span><h3>User-Centered Design</h3><p>Every decision is tested against real people.</p></div>
+      <div class="why-i wide reveal" style="--d:.3s"><span>04</span><h3>Performance Driven Development</h3><p>Optimized animations, tiny payloads and top Core Web Vitals — beauty that loads fast.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="process">
+  <div class="wrap">
+    <p class="eyebrow reveal">Our Process</p><h2 class="reveal">From idea to <span class="grad">launch</span></h2>
+    <ol class="timeline" id="timeline">
+      <li class="step reveal"><i>1</i><h3>Discover</h3><p>Goals, audience and opportunity mapping.</p></li>
+      <li class="step reveal" style="--d:.15s"><i>2</i><h3>Design</h3><p>Concepts, prototypes and visual systems.</p></li>
+      <li class="step reveal" style="--d:.3s"><i>3</i><h3>Develop</h3><p>Clean, tested, performant implementation.</p></li>
+      <li class="step reveal" style="--d:.45s"><i>4</i><h3>Deliver</h3><p>Launch, handover and continuous improvement.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec alt" id="testimonials">
+  <div class="wrap">
+    <p class="eyebrow reveal">Testimonials</p><h2 class="reveal">Words from <span class="grad">partners</span></h2>
+    <div class="slider reveal" id="slider" aria-roledescription="carousel" aria-label="Testimonials">
+      <div class="track" id="track">
+        <figure class="slide glass"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>NEXORA turned a vague idea into a product our users love. The motion and polish are unreal.</blockquote><figcaption><span class="av">AK</span><div><b>Amelia Khan</b><small>CEO, Lumen Labs</small></div></figcaption></figure>
+        <figure class="slide glass"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Fast, precise and endlessly creative. Our dashboard went from cluttered to cinematic.</blockquote><figcaption><span class="av">RM</span><div><b>Rohan Mehta</b><small>CTO, Vertex Data</small></div></figcaption></figure>
+        <figure class="slide glass"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Conversions jumped after launch. They understand both design and business.</blockquote><figcaption><span class="av">SL</span><div><b>Sofia Laurent</b><small>Founder, Orbitry</small></div></figcaption></figure>
+      </div>
+      <div class="slider-ctl"><button id="prev" aria-label="Previous testimonial">←</button><div class="dots" id="dots"></div><button id="next" aria-label="Next testimonial">→</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec cta" id="contact">
+  <div class="cta-glow"></div>
+  <div class="wrap center">
+    <h2 class="reveal">READY TO BUILD SOMETHING <span class="grad">EXTRAORDINARY?</span></h2>
+    <p class="muted reveal">Tell us about your vision. We’ll reply within one business day.</p>
+    <div class="cta-row reveal"><a class="btn" href="#cform" data-magnetic>Start a Project</a><a class="btn ghost" href="mailto:hello@nexora.studio" data-magnetic>Contact Us</a></div>
+    <form class="glass form reveal" id="cform" novalidate>
+      <label>Name<input name="name" type="text" autocomplete="name" required minlength="2"></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label class="full">Message<textarea name="message" rows="4" required minlength="10"></textarea></label>
+      <button class="btn full" type="submit">Send Message</button>
+      <p class="status full" id="status" role="status" aria-live="polite"></p>
+      <p class="note full">Demo form: validation runs in the browser. Real delivery needs a backend or a form service (Formspree, Web3Forms, etc.).</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap f-grid">
+    <div><a class="logo" href="#home">NEX<b>ORA</b></a><p class="muted">A digital innovation studio crafting the future of digital experiences.</p></div>
+    <nav aria-label="Footer"><h4>Navigate</h4><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Services"><h4>Services</h4><a href="#services">Web Development</a><a href="#services">UI/UX Design</a><a href="#services">Digital Strategy</a><a href="#services">Creative Technology</a></nav>
+    <div><h4>Connect</h4><a href="https://github.com" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a><a href="https://x.com" target="_blank" rel="noopener">X / Twitter</a><a href="mailto:hello@nexora.studio">hello@nexora.studio</a></div>
+  </div>
+  <div class="wrap copy"><span>© <span id="year">2026</span> NEXORA. All rights reserved.</span></div>
+</footer>
+<button class="totop" id="totop" aria-label="Back to top">↑</button>
+<script src="script.js" defer></script>
+</body>
+</html>
